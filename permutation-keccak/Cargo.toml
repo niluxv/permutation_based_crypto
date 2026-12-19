@@ -20,4 +20,4 @@ debug = []
 
 [dependencies]
 crypto-permutation = { version = "0.1", features = ["io_le_uint_slice", "io_uint_u64"] }
-keccak = "0.1"
+keccak = "0.2"
