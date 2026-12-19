@@ -7,7 +7,7 @@ members = [
     "deck-farfalle",
 ]
 
-resolver = "2"
+resolver = "3"
 
 [patch.crates-io]
 crypto-permutation = { path = "crypto-permutation" }
