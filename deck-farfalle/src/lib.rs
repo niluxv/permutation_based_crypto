@@ -75,7 +75,10 @@ pub trait FarfalleConfig: Default + Clone {
 }
 
 impl<C: FarfalleConfig> DeckFunction for Farfalle<C> {
-    type InputWriter<'a> = InputWriter<'a, C> where Self: 'a;
+    type InputWriter<'a>
+        = InputWriter<'a, C>
+    where
+        Self: 'a;
     type OutputGenerator = FarfalleOutputGenerator<C>;
 
     fn init(key: &[u8; 32]) -> Self {
